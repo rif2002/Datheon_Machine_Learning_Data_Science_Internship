@@ -40,7 +40,5 @@ The Iris dataset contains 150 samples with four features:
 The models were compared using classification metrics and confusion matrices to understand their performance in predicting Iris flower species.
 
 ## Project File
-`iris_classification.ipynb` – Contains the complete Python code, analysis, visualisations and model evaluation.
+`iris_classification.ipynb` - Contains the complete Python code, analysis, visualisations and model evaluation.
 
-## Conclusion
-This project demonstrates a basic machine learning classification workflow, from data exploration and preprocessing to model training, evaluation and comparison.
