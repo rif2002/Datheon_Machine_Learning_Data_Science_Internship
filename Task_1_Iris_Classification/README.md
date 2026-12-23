@@ -1,4 +1,4 @@
-# Task 1 – Iris Flower Classification
+# Task 1 - Iris Flower Classification
 
 ## Project Overview
 This project uses machine learning to classify Iris flowers into three species: Setosa, Versicolor, and Virginica.
